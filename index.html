@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Pribadi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="profile-header">
+                    <img src="assets/profile.jpg" alt="Foto Profil" class="profile-pic">
+                    <h1 class="name">Rizky Maulana Yusuf</h1>
+                </div>
+                <nav class="nav">
+                    <a href="#tentang" class="nav-link">Tentang Saya</a>
+                    <a href="#proyek" class="nav-link">Proyek Saya</a>
+                    <a href="#kontak" class="nav-link">Kontak</a>
+                </nav>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#tentang" class="mobile-nav-link">Tentang Saya</a>
+        <a href="#proyek" class="mobile-nav-link">Proyek Saya</a>
+        <a href="#kontak" class="mobile-nav-link">Kontak</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content fade-in">
+                <h2 class="hero-title">Halo, Saya Rizky Maulana Yusuf <span class="gradient-text">Developer Kreatif</span></h2>
+                <p class="hero-subtitle">Membangun pengalaman digital yang indah dan fungsional</p>
+                <a href="#proyek" class="btn-primary">Lihat Karya Saya</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Saya Section -->
+    <section id="tentang" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Tentang Saya</h2>
+            <div class="about-content fade-in">
+                <div class="about-text">
+                    <p>
+                        Halo! Saya seorang pengembang web yang passionate dalam menciptakan 
+                        pengalaman digital yang menarik dan intuitif. Dengan keahlian dalam 
+                        front-end dan back-end development, saya senang mengubah ide-ide 
+                        kreatif menjadi kenyataan.
+                    </p>
+                    <p>
+                        Bidang keahlian saya meliputi:
+                    </p>
+                    <div class="skills">
+                        <span class="skill-tag">HTML/CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">UI/UX Design</span>
+                        <span class="skill-tag">Responsive Design</span>
+                    </div>
+                    <p>
+                        Saya selalu antusias untuk belajar teknologi baru dan berkolaborasi 
+                        dalam proyek-proyek yang menantang.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyek Section -->
+    <section id="proyek" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title fade-in">Proyek & Tugas Saya</h2>
+            <div class="projects-grid">
+                <!-- Project Card 1 -->
+                <div class="project-card fade-in">
+                    <div class="project-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3 class="project-title">E-Commerce Platform</h3>
+                    <p class="project-description">
+                        Platform e-commerce modern dengan fitur keranjang belanja, 
+                        pembayaran, dan dashboard admin.
+                    </p>
+                    <p class="project-date">
+                        <i class="far fa-calendar"></i> Selesai: Oktober 2025
+                    </p>
+                    <button class="btn-secondary">
+                        <i class="fas fa-eye"></i> Lihat Detail
+                    </button>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="project-card fade-in">
+                    <div class="project-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="project-title">Aplikasi Mobile Fitness</h3>
+                    <p class="project-description">
+                        Aplikasi tracking fitness dengan fitur monitoring kalori, 
+                        workout plan, dan progress tracking.
+                    </p>
+                    <p class="project-date">
+                        <i class="far fa-calendar"></i> Selesai: September 2025
+                    </p>
+                    <button class="btn-secondary">
+                        <i class="fas fa-eye"></i> Lihat Detail
+                    </button>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="project-card fade-in">
+                    <div class="project-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="project-title">Dashboard Analytics</h3>
+                    <p class="project-description">
+                        Dashboard interaktif untuk visualisasi data dengan 
+                        grafik real-time dan laporan otomatis.
+                    </p>
+                    <p class="project-date">
+                        <i class="far fa-calendar"></i> Selesai: November 2025
+                    </p>
+                    <button class="btn-secondary">
+                        <i class="fas fa-eye"></i> Lihat Detail
+                    </button>
+                </div>
+
+                <!-- Project Card 4 -->
+                <div class="project-card fade-in">
+                    <div class="project-icon">
+                        <i class="fas fa-blog"></i>
+                    </div>
+                    <h3 class="project-title">Blog Platform</h3>
+                    <p class="project-description">
+                        Platform blog dengan editor rich text, sistem komentar, 
+                        dan fitur pencarian artikel.
+                    </p>
+                    <p class="project-date">
+                        <i class="far fa-calendar"></i> Selesai: November 2025
+                    </p>
+                    <button class="btn-secondary">
+                        <i class="fas fa-eye"></i> Lihat Detail
+                    </button>
+                </div>
+
+                <!-- Project Card 5 -->
+                <div class="project-card fade-in">
+                    <div class="project-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3 class="project-title">Game Puzzle Interaktif</h3>
+                    <p class="project-description">
+                        Game puzzle berbasis web dengan level progresif 
+                        dan sistem skor online.
+                    </p>
+                    <p class="project-date">
+                        <i class="far fa-calendar"></i> Selesai: November 2025
+                    </p>
+                    <button class="btn-secondary">
+                        <i class="fas fa-eye"></i> Lihat Detail
+                    </button>
+                </div>
+
+                <!-- Project Card 6 -->
+                <div class="project-card fade-in">
+                    <div class="project-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3 class="project-title">Task Management App</h3>
+                    <p class="project-description">
+                        Aplikasi manajemen tugas dengan fitur drag & drop, 
+                        deadline reminder, dan kolaborasi tim.
+                    </p>
+                    <p class="project-date">
+                        <i class="far fa-calendar"></i> Selesai: November 2025
+                    </p>
+                    <button class="btn-secondary">
+                        <i class="fas fa-eye"></i> Lihat Detail
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak Section -->
+    <section id="kontak" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Mari Terhubung</h2>
+            <p class="contact-subtitle fade-in">
+                Tertarik untuk berkolaborasi? Jangan ragu untuk menghubungi saya!
+            </p>
+            <div class="social-links fade-in">
+                <a href="mailto:email@example.com" class="social-link">
+                    <i class="fas fa-envelope"></i>
+                    <span>Email</span>
+                </a>
+                <a href="https://github.com/username" target="_blank" class="social-link">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+                <a href="https://linkedin.com/in/username" target="_blank" class="social-link">
+                    <i class="fab fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="https://instagram.com/username" target="_blank" class="social-link">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Rizky Maulana Yusuf. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Tugas - Portofolio</title>
+    <link rel="stylesheet" href="tugas-style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="profile-header">
+                    <img src="assets/profile.jpg" alt="Foto Profil" class="profile-pic">
+                    <h1 class="name">Daftar Tugas Praktikum</h1>
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Kembali ke Home</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-tugas">
+        <div class="container">
+            <h1 class="hero-title fade-in">📚 Kumpulan Tugas & Latihan</h1>
+            <p class="hero-subtitle fade-in">Dokumentasi lengkap perjalanan belajar pemrograman web</p>
+        </div>
+    </section>
+
+    <!-- Tugas Section -->
+    <section class="tugas-section">
+        <div class="container">
+            
+            <!-- HTML Dasar -->
+            <div class="category-section fade-in">
+                <h2 class="category-title">
+                    <i class="fab fa-html5"></i> HTML Dasar
+                </h2>
+                <div class="tugas-grid">
+                    
+                    <div class="tugas-card">
+                        <div class="tugas-number">01</div>
+                        <h3>Website Film Terkenal</h3>
+                        <p>Belajar menggunakan heading (h1-h6), paragraf, dan horizontal rule</p>
+                        <div class="tugas-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">Heading</span>
+                            <span class="tag">HR</span>
+                        </div>
+                        <a href="latihan2.html" class="btn-tugas">
+                            <i class="fas fa-eye"></i> Lihat Tugas
+                        </a>
+                    </div>
+
+                    <div class="tugas-card">
+                        <div class="tugas-number">02</div>
+                        <h3>Karakter Khusus HTML</h3>
+                        <p>Eksplorasi tag formatting: bold, italic, underline, strike, blink, dll</p>
+                        <div class="tugas-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">Format Text</span>
+                            <span class="tag">Special Chars</span>
+                        </div>
+                        <a href="latihan3.html" class="btn-tugas">
+                            <i class="fas fa-eye"></i> Lihat Tugas
+                        </a>
+                    </div>
+
+                    <div class="tugas-card">
+                        <div class="tugas-number">03</div>
+                        <h3>Video Player HTML5</h3>
+                        <p>Implementasi video HTML5 dengan kontrol JavaScript (play, pause, resize)</p>
+                        <div class="tugas-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">Video</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <a href="latihan4.html" class="btn-tugas">
+                            <i class="fas fa-eye"></i> Lihat Tugas
+                        </a>
+                    </div>
+
+                    <div class="tugas-card">
+                        <div class="tugas-number">04</div>
+                        <h3>Hyperlink & Navigation</h3>
+                        <p>Membuat sistem navigasi dengan hyperlink internal dan eksternal</p>
+                        <div class="tugas-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">Hyperlink</span>
+                            <span class="tag">Navigation</span>
+                        </div>
+                        <a href="latihan5.html" class="btn-tugas">
+                            <i class="fas fa-eye"></i> Lihat Tugas
+                        </a>
+                    </div>
+
+                    <div class="tugas-card">
+                        <div class="tugas-number">05</div>
+                        <h3>List Multi Level</h3>
+                        <p>Struktur list bersarang (ordered, unordered) untuk komponen sistem komputer</p>
+                        <div class="tugas-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">List</span>
+                            <span class="tag">Nested</span>
+                        </div>
+                        <a href="latihan6.html" class="btn-tugas">
+                            <i class="fas fa-eye"></i> Lihat Tugas
+                        </a>
+                    </div>
+
+                    <div class="tugas-card">
+                        <div class="tugas-number">06</div>
+                        <h3>Tabel Biodata Siswa</h3>
+                        <p>Penggunaan tabel dengan colspan, rowspan, dan styling dasar</p>
+                        <div class="tugas-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">Table</span>
+                            <span class="tag">Colspan/Rowspan</span>
+                        </div>
+                        <a href="latihan7.html" class="btn-tugas">
+                            <i class="fas fa-eye"></i> Lihat Tugas
+                        </a>
+                    </div>
+
+                    <div class="tugas-card">
+                        <div class="tugas-number">07</div>
+                        <h3>Form Pendaftaran</h3>
+                        <p>Membuat form dengan input text, radio button, select, dan textarea</p>
+                        <div class="tugas-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">Form</span>
+                            <span class="tag">Input</span>
+                        </div>
+                        <a href="latihan8.html" class="btn-tugas">
+                            <i class="fas fa-eye"></i> Lihat Tugas
+                        </a>
+                    </div>
+
+                    <div class="tugas-card">
+                        <div class="tugas-number">08</div>
+                        <h3>Halaman Home dengan Frame</h3>
+                        <p>Implementasi marquee, blink, dan formatting text dasar</p>
+                        <div class="tugas-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">Marquee</span>
+                            <span class="tag">Animation</span>
+                        </div>
+                        <a href="latihan9home.html" class="btn-tugas">
+                            <i class="fas fa-eye"></i> Lihat Tugas
+                        </a>
+                    </div>
+
+                    <div class="tugas-card">
+                        <div class="tugas-number">09</div>
+                        <h3>Menu Navigation</h3>
+                        <p>Membuat menu navigasi dengan hyperlink dan target frame</p>
+                        <div class="tugas-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">Menu</span>
+                            <span class="tag">Frame</span>
+                        </div>
+                        <a href="latihan9menu.html" class="btn-tugas">
+                            <i class="fas fa-eye"></i> Lihat Tugas
+                        </a>
+                    </div>
+
+                    <div class="tugas-card">
+                        <div class="tugas-number">10</div>
+                        <h3>Penggunaan IFRAME</h3>
+                        <p>Embed website eksternal menggunakan iframe</p>
+                        <div class="tugas-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">iframe</span>
+                            <span class="tag">Embed</span>
+                        </div>
+                        <a href="latihan10.html" class="btn-tugas">
+                            <i class="fas fa-eye"></i> Lihat Tugas
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- CSS Styling -->
+            <div class="category-section fade-in">
+                <h2 class="category-title">
+                    <i class="fab fa-css3-alt"></i> CSS Styling
+                </h2>
+                <div class="tugas-grid">
+                    
+                    <div class="tugas-card">
+                        <div class="tugas-number">11</div>
+                        <h3>Layout Design dengan CSS</h3>
+                        <p>Membuat layout website dengan wrapper, header, sidebar, content, dan footer</p>
+                        <div class="tugas-tags">
+                            <span class="tag">CSS</span>
+                            <span class="tag">Layout</span>
+                            <span class="tag">Float</span>
+                        </div>
+                        <a href="latihan11.html" class="btn-tugas">
+                            <i class="fas fa-eye"></i> Lihat Tugas
+                        </a>
+                    </div>
+
+                    <div class="tugas-card">
+                        <div class="tugas-number">12</div>
+                        <h3>CSS Selectors & Properties</h3>
+                        <p>Eksplorasi berbagai selector CSS: class, id, pseudo-class, pseudo-element</p>
+                        <div class="tugas-tags">
+                            <span class="tag">CSS</span>
+                            <span class="tag">Selectors</span>
+                            <span class="tag">Advanced</span>
+                        </div>
+                        <a href="latihan12.html" class="btn-tugas">
+                            <i class="fas fa-eye"></i> Lihat Tugas
+                        </a>
+                    </div>
+
+                    <div class="tugas-card">
+                        <div class="tugas-number">13</div>
+                        <h3>Perbedaan Class dan ID</h3>
+                        <p>Memahami perbedaan penggunaan class dan id dalam CSS</p>
+                        <div class="tugas-tags">
+                            <span class="tag">CSS</span>
+                            <span class="tag">Class</span>
+                            <span class="tag">ID</span>
+                        </div>
+                        <a href="latihan13.html" class="btn-tugas">
+                            <i class="fas fa-eye"></i> Lihat Tugas
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- JavaScript Programming -->
+            <div class="category-section fade-in">
+                <h2 class="category-title">
+                    <i class="fab fa-js-square"></i> JavaScript Programming
+                </h2>
+                <div class="tugas-grid">
+                    
+                    <div class="tugas-card">
+                        <div class="tugas-number">14</div>
+                        <h3>Variabel JavaScript</h3>
+                        <p>Belajar deklarasi variabel, assignment, dan tipe data</p>
+                        <div class="tugas-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Variable</span>
+                            <span class="tag">Alert</span>
+                        </div>
+                        <a href="latihan14.html" class="btn-tugas">
+                            <i class="fas fa-eye"></i> Lihat Tugas
+                        </a>
+                    </div>
+
+                    <div class="tugas-card">
+                        <div class="tugas-number">15</div>
+                        <h3>Menghitung Luas Persegi</h3>
+                        <p>Program menghitung luas persegi panjang dengan input prompt</p>
+                        <div class="tugas-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Prompt</span>
+                            <span class="tag">Aritmatika</span>
+                        </div>
+                        <a href="latihan15.html" class="btn-tugas">
+                            <i class="fas fa-eye"></i> Lihat Tugas
+                        </a>
+                    </div>
+
+                    <div class="tugas-card">
+                        <div class="tugas-number">16</div>
+                        <h3>Kalkulator Sederhana</h3>
+                        <p>Aplikasi kalkulator dengan operasi +, -, *, /, ^ menggunakan form</p>
+                        <div class="tugas-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Calculator</span>
+                            <span class="tag">Form</span>
+                        </div>
+                        <a href="latihan16.html" class="btn-tugas">
+                            <i class="fas fa-eye"></i> Lihat Tugas
+                        </a>
+                    </div>
+
+                    <div class="tugas-card">
+                        <div class="tugas-number">17</div>
+                        <h3>Penghitung Harga Barang</h3>
+                        <p>Aplikasi menghitung harga dengan sistem diskon bertingkat (if-else)</p>
+                        <div class="tugas-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">If-Else</span>
+                            <span class="tag">Discount</span>
+                        </div>
+                        <a href="latihan17.html" class="btn-tugas">
+                            <i class="fas fa-eye"></i> Lihat Tugas
+                        </a>
+                    </div>
+
+                    <div class="tugas-card">
+                        <div class="tugas-number">18</div>
+                        <h3>Form dengan Radio Button</h3>
+                        <p>Validasi input menggunakan radio button dan alert JavaScript</p>
+                        <div class="tugas-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Radio Button</span>
+                            <span class="tag">Form Validation</span>
+                        </div>
+                        <a href="latihan18.html" class="btn-tugas">
+                            <i class="fas fa-eye"></i> Lihat Tugas
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Statistics -->
+            <div class="stats-section fade-in">
+                <div class="stat-card">
+                    <div class="stat-number">18</div>
+                    <div class="stat-label">Total Tugas</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">Kategori</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Selesai</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Portofolio Tugas Praktikum Web Programming</p>
+        </div>
+    </footer>
+
+    <script src="tugas-script.js"></script>
+</body>
+</html>
+
+<!-- Tambahkan card ini di section proyek -->
+<div class="project-card fade-in" data-category="web">
+    <div class="project-status status-completed">Selesai</div>
+    <div class="project-icon">
+        <i class="fas fa-graduation-cap"></i>
+    </div>
+    <h3 class="project-title">Kumpulan Tugas Praktikum Web</h3>
+    <p class="project-description">
+        Dokumentasi lengkap 18 tugas praktikum pemrograman web mencakup 
+        HTML, CSS, dan JavaScript dengan berbagai studi kasus.
+    </p>
+    <div class="project-tech">
+        <span class="tech-badge">HTML5</span>
+        <span class="tech-badge">CSS3</span>
+        <span class="tech-badge">JavaScript</span>
+    </div>
+    <p class="project-date">
+        <i class="far fa-calendar"></i> Selesai: November 2025
+    </p>
+    <div class="project-actions">
+        <a href="tugas.html" class="btn-secondary">
+            <i class="fas fa-eye"></i> Lihat Semua Tugas
+        </a>
+    </div>
+</div>
